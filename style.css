@@ -1,22 +1,22 @@
 :root {
   color-scheme: light dark;
-  --paper: light-dark(#fbf8f3, #191a1e);
-  --paper-warm: light-dark(#f6f0e8, #202227);
+  --paper: light-dark(#fbf8f3, #383634);
+  --paper-warm: light-dark(#f6f0e8, #423e3b);
   --ink: light-dark(#29303a, #e8e6e1);
-  --muted: light-dark(#4f5864, #b5b6bb);
-  --link: light-dark(#615b86, #bcb3dd);
+  --muted: light-dark(#4f5864, #d0cac5);
+  --link: light-dark(#615b86, #dfceed);
   --heading: light-dark(#383847, #f1eee8);
   --rule: light-dark(rgba(104, 98, 142, .20), rgba(195, 197, 207, .16));
-  --paper-mid: light-dark(#fdfbf7, #18191d);
-  --glow: light-dark(rgba(219, 224, 224, .47), rgba(115, 123, 138, .09));
-  --surface: light-dark(#ffffff, #24262b);
-  --figure-mat: light-dark(#f7f4ef, #34363b);
-  --contact: light-dark(rgba(255, 255, 255, .7), #2c2e34);
-  --primary-label: light-dark(#ffffff, #ded8ee);
-  --primary-fill: light-dark(#383847, #383542);
+  --paper-mid: light-dark(#fdfbf7, #373534);
+  --glow: light-dark(rgba(219, 224, 224, .47), rgba(193, 172, 151, .10));
+  --surface: light-dark(#ffffff, #474442);
+  --figure-mat: light-dark(#f7f4ef, #514d49);
+  --contact: light-dark(rgba(255, 255, 255, .7), #4c4845);
+  --primary-label: light-dark(#ffffff, #f0e6fa);
+  --primary-fill: light-dark(#383847, #514a59);
   --card-shadow: light-dark(#1018280d, #06070820);
   --title-secondary: light-dark(#48505c, #d5d4d1);
-  --byline: light-dark(#606975, #bababe);
+  --byline: light-dark(#606975, #d2cbc6);
 }
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
