@@ -1,0 +1,423 @@
+[
+  {
+    "scholar_id": "vYL7B1UAAAAJ:roLk4NBRz8UC",
+    "scholar_title": "HygieneRoboBench: Benchmarking Hygiene-Aware Planning for Household Robots",
+    "title": "HygieneRoboBench: Benchmarking Hygiene-Aware Planning for Household Robots",
+    "authors": [
+      "Yurun Chen",
+      "Josh Qixuan Sun",
+      "Jason Qin",
+      "Chengtai Li",
+      "Tianyi Wang",
+      "Mark Crowley",
+      "Wentao Zhu"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2610.08642",
+      "Project": "https://euron-zc.github.io/HygieneRoboBench/",
+      "Code": "https://github.com/Euron-ZC/HygieneRoboBench"
+    },
+    "figure": "assets/hygienerobobench.webp",
+    "figure_alt": "Contact history and hygiene-aware robot task execution",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 1,
+      "crop_pt": [
+        53,
+        219,
+        560,
+        387
+      ],
+      "pdf_sha256": "57af83dba0024a404e8c5792e6d8f9c16854c4ab87d8b4247b539337be75097f",
+      "source_url": "https://arxiv.org/pdf/2610.08642"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:Se3iqnhoufwC",
+    "scholar_title": "GAUGE: Planner-Conditioned Active Calibration of Opaque Quadruped Velocity Interfaces",
+    "title": "GAUGE: Planner-Conditioned Active Calibration of Opaque Quadruped Velocity Interfaces",
+    "authors": [
+      "Tianhao Zang",
+      "Zihan Liu",
+      "Shanze Wang",
+      "Liyou Luo",
+      "Xingjian Xie",
+      "Chengtai Li",
+      "Wei Zhang"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2609.32154",
+      "Code": "https://github.com/Liyou2472276/CalibAgent"
+    },
+    "figure": "assets/gauge.webp",
+    "figure_alt": "GAUGE calibration, navigation and drift recovery",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 3,
+      "crop_pt": [
+        55,
+        49,
+        557,
+        322
+      ],
+      "pdf_sha256": "5bb2ac3c7b8d66ea9b1ff74c85b5d624bbe42971fbbeaaa0e989c9fd7836001d",
+      "source_url": "https://arxiv.org/pdf/2609.32154"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:_FxGoFyzp5QC",
+    "scholar_title": "Towards the harness of embodied agents",
+    "title": "Towards the Harness of Embodied Agents",
+    "authors": [
+      "Qi Wang",
+      "Tianyi Wang",
+      "Chengyang Li",
+      "Shikun Ban",
+      "Yurun Chen",
+      "Yizhong Ge",
+      "Jason Qin",
+      "Chengtai Li",
+      "Wentao Zhu"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "links": {
+      "Paper": "https://arxiv.org/abs/2608.11246",
+      "Project": "https://eit-hai.github.io/thea/",
+      "Code": "https://github.com/EIT-HAI/Thea"
+    },
+    "figure": "assets/thea.webp",
+    "figure_alt": "Thea harness architecture and three robot embodiments",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 3,
+      "crop_pt": [
+        66,
+        82,
+        525,
+        415
+      ],
+      "pdf_sha256": "97b54b49beb2ea8a26704e820fd5acaa34758a69ec6875d75e9e10aa75b12440",
+      "source_url": "https://arxiv.org/pdf/2608.11246"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:ufrVoPGSRksC",
+    "scholar_title": "Predictive Reasoning with Augmented Anomaly Contrastive Learning for Compositional Visual Relations",
+    "title": "Predictive Reasoning With Augmented Anomaly Contrastive Learning for Compositional Visual Relations",
+    "authors": [
+      "Chengtai Li",
+      "Yuting He",
+      "Jianfeng Ren",
+      "Ruibin Bai",
+      "Yitian Zhao",
+      "Heng Yu",
+      "Xudong Jiang"
+    ],
+    "year": 2026,
+    "venue": "IEEE TMM",
+    "links": {
+      "Paper": "https://doi.org/10.1109/TMM.2026.3668614"
+    },
+    "figure": "assets/predictive-reasoning.webp",
+    "figure_alt": "Outlier detection in compositional visual reasoning",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 1,
+      "crop_pt": [
+        308,
+        170,
+        567,
+        321
+      ],
+      "pdf_sha256": "6dc365013ee327f88d7662cef82e28c4899e1447f3c05c551423bfd697392e5d",
+      "source_url": "https://arxiv.org/pdf/2603.01125"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:LkGwnXOMwfcC",
+    "scholar_title": "DIRCR: Dual-Inference Rule-Contrastive Reasoning for Solving Ravens",
+    "title": "DIRCR: Dual-Inference Rule-Contrastive Reasoning for Solving Ravens",
+    "authors": [
+      "Jiachen Zhang",
+      "Chengtai Li",
+      "Jianfeng Ren",
+      "Linlin Shen",
+      "Zheng Lu",
+      "Ruibin Bai"
+    ],
+    "year": 2026,
+    "venue": "ICASSP",
+    "links": {
+      "Paper": "https://doi.org/10.1109/icassp55912.2026.11461283",
+      "Code": "https://github.com/csZack-Zhang/DIRCR"
+    },
+    "figure": "assets/dircr.webp",
+    "figure_alt": "Dual-inference rule-contrastive reasoning architecture",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 2,
+      "crop_pt": [
+        58,
+        66,
+        562,
+        359
+      ],
+      "pdf_sha256": "e444d49b704328a9bf06f746d56b15c44fcda9295569f1e28188572be6e3f09f",
+      "source_url": "https://arxiv.org/pdf/2604.17584"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:WF5omc3nYNoC",
+    "scholar_title": "DSRF: A Dynamic and Scalable Reasoning Framework for Solving RPMs",
+    "title": "DSRF: A Dynamic and Scalable Reasoning Framework for Solving RPMs",
+    "authors": [
+      "Chengtai Li",
+      "Yuting He",
+      "Jianfeng Ren",
+      "Ruibin Bai",
+      "Yitian Zhao",
+      "Xudong Jiang"
+    ],
+    "year": 2025,
+    "venue": "NeurIPS",
+    "links": {
+      "Paper": "https://neurips.cc/virtual/2025/poster/118854",
+      "Code": "https://github.com/UNNCRoxLi/DSRF"
+    },
+    "figure": "assets/dsrf.webp",
+    "figure_alt": "Multi-view reasoning pyramid in DSRF",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 2,
+      "crop_pt": [
+        139,
+        69,
+        468,
+        267
+      ],
+      "pdf_sha256": "dee71af03bc47ecb1b52236e1eb7d5d802324167740dc173df43be289084bf23",
+      "source_url": "https://neurips.cc/virtual/2025/poster/118854"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:Y0pCki6q_DkC",
+    "scholar_title": "DARR: A dual-branch arithmetic regression reasoning framework for solving machine number reasoning",
+    "title": "DARR: A Dual-Branch Arithmetic Regression Reasoning Framework for Solving Machine Number Reasoning",
+    "authors": [
+      "Chengtai Li",
+      "Yee Yang Tan",
+      "Yuting He",
+      "Jianfeng Ren",
+      "Ruibin Bai",
+      "Yitian Zhao",
+      "Heng Yu",
+      "Xudong Jiang"
+    ],
+    "year": 2025,
+    "venue": "AAAI (Oral)",
+    "links": {
+      "Paper": "https://doi.org/10.1609/aaai.v39i2.32127",
+      "Code": "https://github.com/Yang8823/DARR-MNR"
+    },
+    "figure": "assets/darr.webp",
+    "figure_alt": "Machine number reasoning task and arithmetic expressions",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 1,
+      "crop_pt": [
+        316,
+        269,
+        559,
+        387
+      ],
+      "pdf_sha256": "92b8210fd0680f9b6277b1920ab4c19f4d10791a7ad80eac5b89bd2c3227223f",
+      "source_url": "https://doi.org/10.1609/aaai.v39i2.32127"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:Tyk-4Ss8FVUC",
+    "scholar_title": "DBCR: Exploiting Both Intra-cluster and Extra-cluster Relations for Compositional Reasoning",
+    "title": "DBCR: Exploiting Both Intra-cluster and Extra-cluster Relations for Compositional Reasoning",
+    "authors": [
+      "Chengtai Li",
+      "Guosheng Su",
+      "Jianfeng Ren",
+      "Ruibin Bai",
+      "Yitian Zhao",
+      "Xudong Jiang"
+    ],
+    "year": 2025,
+    "venue": "ICASSP",
+    "links": {
+      "Paper": "https://doi.org/10.1109/icassp49660.2025.10888926",
+      "Code": "https://github.com/He1mont/DBCR"
+    },
+    "figure": "assets/dbcr.webp",
+    "figure_alt": "DBCR intra-cluster and extra-cluster reasoning branches",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 2,
+      "crop_pt": [
+        99,
+        44,
+        509,
+        269
+      ],
+      "pdf_sha256": "b43ba2dfc51982416f55dcdbf04196540ffaad1764eaeac7370e2f54cccf6769",
+      "source_url": "https://doi.org/10.1109/ICASSP49660.2025.10888926"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:YsMSGLbcyi4C",
+    "scholar_title": "De 2 r: Unifying DVFS and Early-Exit for Embedded AI Inference via Reinforcement Learning",
+    "title": "De²r: Unifying DVFS and Early-Exit for Embedded AI Inference via Reinforcement Learning",
+    "authors": [
+      "Yuting He",
+      "Jingjin Li",
+      "Chengtai Li",
+      "Qingyu Yang",
+      "Zheng Wang",
+      "Heshan Du",
+      "Jianfeng Ren",
+      "Heng Yu"
+    ],
+    "year": 2025,
+    "venue": "DATE",
+    "links": {
+      "Paper": "https://doi.org/10.23919/date64628.2025.10992707"
+    },
+    "figure": "assets/de2r.webp",
+    "figure_alt": "De²r early-exit network, DVFS governor and reinforcement learning agent",
+    "figure_source": {
+      "figure_number": 1,
+      "source_url": "https://www.semanticscholar.org/paper/fb2768860e4456b86254134c6a62e7977e829718",
+      "original_sha256": "b8cdd7582d8a7fdeba5e047186fb6b64f86b5523564df6751ef8cadd26b47011"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:W7OEmFMy1HYC",
+    "scholar_title": "Regression residual reasoning with pseudo-labeled contrastive learning for uncovering multiple complex compositional relations",
+    "title": "Regression Residual Reasoning with Pseudo-labeled Contrastive Learning for Uncovering Multiple Complex Compositional Relations",
+    "authors": [
+      "Chengtai Li",
+      "Yuting He",
+      "Jianfeng Ren",
+      "Ruibin Bai",
+      "Yitian Zhao",
+      "Heng Yu",
+      "Xudong Jiang"
+    ],
+    "year": 2024,
+    "venue": "IJCAI",
+    "links": {
+      "Paper": "https://www.ijcai.org/proceedings/2024/384",
+      "Code": "https://github.com/wozhendetainanle/R3PCL"
+    },
+    "figure": "assets/r3pcl.webp",
+    "figure_alt": "Compositional-relation reasoning task and verification model",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 1,
+      "crop_pt": [
+        310,
+        283,
+        563,
+        464
+      ],
+      "pdf_sha256": "1204d64caef5b9fc643fb93e256bb5146e95036f8d4bcdb6bb267a0359671ce5",
+      "source_url": "https://www.ijcai.org/proceedings/2024/0384.pdf"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:eQOLeE2rZwMC",
+    "scholar_title": "Dual-Branch StarNet with Mutual Attention and U-Net Denoising for Simultaneously Recognizing Keywords and Speakers",
+    "title": "Dual-Branch StarNet with Mutual Attention and U-Net Denoising for Simultaneously Recognizing Keywords and Speakers",
+    "authors": [
+      "Yuting He",
+      "Chengtai Li",
+      "Heng Yu",
+      "Jianfeng Ren",
+      "Zheng Wang",
+      "Heshan Du",
+      "Yinshui Xia"
+    ],
+    "year": 2024,
+    "venue": "ICONIP",
+    "links": {
+      "Paper": "https://doi.org/10.1007/978-981-96-6588-4_20"
+    },
+    "figure": "assets/starnet.webp",
+    "figure_alt": "Dual-Branch StarNet architecture for keyword spotting and speaker verification",
+    "figure_source": {
+      "figure_number": 1,
+      "source_url": "https://link.springer.com/chapter/10.1007/978-981-96-6588-4_20/figures/1",
+      "original_sha256": "68ccac62008bf6073ab0cc601d8c2012b1cecbc8d0d6ce763d9994f15c36b8bd"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:u5HHmVD_uO8C",
+    "scholar_title": "Natural language processing applications for computer-aided diagnosis in oncology",
+    "title": "Natural Language Processing Applications for Computer-Aided Diagnosis in Oncology",
+    "authors": [
+      "Chengtai Li",
+      "Yiming Zhang",
+      "Ying Weng",
+      "Boding Wang",
+      "Zhenzhu Li"
+    ],
+    "year": 2023,
+    "venue": "Diagnostics",
+    "links": {
+      "Paper": "https://doi.org/10.3390/diagnostics13020286"
+    },
+    "figure": "assets/oncology-nlp.webp",
+    "figure_alt": "Extracting clinical findings for computer-aided diagnosis",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 2,
+      "crop_pt": [
+        164,
+        306,
+        420,
+        665
+      ],
+      "pdf_sha256": "f321fdec35143037e86577fe179390b312a3e58b16f27c9149c062ea173bab89",
+      "source_url": "https://mdpi-res.com/d_attachment/diagnostics/diagnostics-13-00286/article_deploy/diagnostics-13-00286.pdf"
+    }
+  },
+  {
+    "scholar_id": "vYL7B1UAAAAJ:u-x6o8ySG0sC",
+    "scholar_title": "A systematic review of application progress on machine learning-based natural language processing in breast cancer over the past 5 years",
+    "title": "A Systematic Review of Application Progress on Machine Learning-Based Natural Language Processing in Breast Cancer over the Past 5 Years",
+    "authors": [
+      "Chengtai Li",
+      "Ying Weng",
+      "Yiming Zhang",
+      "Boding Wang"
+    ],
+    "year": 2023,
+    "venue": "Diagnostics",
+    "links": {
+      "Paper": "https://doi.org/10.3390/diagnostics13030537"
+    },
+    "figure": "assets/breast-cancer-nlp.webp",
+    "figure_alt": "NLP pipeline for breast cancer applications",
+    "figure_source": {
+      "figure_number": 1,
+      "pdf_page": 3,
+      "crop_pt": [
+        163,
+        193,
+        556,
+        419
+      ],
+      "pdf_sha256": "f695a3f51d498561ace8b1771479e2a9717e96acde5530c67dfd7423388d1fba",
+      "source_url": "https://mdpi-res.com/d_attachment/diagnostics/diagnostics-13-00537/article_deploy/diagnostics-13-00537.pdf"
+    }
+  }
+]
