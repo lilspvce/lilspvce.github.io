@@ -9,7 +9,7 @@
 body {
   margin: 0;
   color: var(--ink);
-  background: #fbfbfc;
+  background: #f8f5ed;
   font: 16px/1.6 Lato, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -18,7 +18,7 @@ a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 .skip:not(:focus) { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
-.masthead { background: white; border-bottom: 1px solid var(--rule); }
+.masthead { background: inherit; border-bottom: 1px solid var(--rule); }
 .masthead nav, .nav-links, footer { display: flex; align-items: center; }
 .masthead nav { min-height: 60px; justify-content: space-between; }
 .site-name { color: var(--ink); font-weight: 700; }
