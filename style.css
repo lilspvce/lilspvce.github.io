@@ -1,16 +1,16 @@
 :root {
   color-scheme: light dark;
-  --paper: light-dark(#fbf8f3, #383634);
-  --paper-warm: light-dark(#f6f0e8, #423e3b);
+  --paper: light-dark(#fbf8f3, #302e2c);
+  --paper-warm: light-dark(#f6f0e8, #3a3633);
   --ink: light-dark(#29303a, #e8e6e1);
   --muted: light-dark(#4f5864, #d0cac5);
   --link: light-dark(#615b86, #dfceed);
   --heading: light-dark(#383847, #f1eee8);
   --rule: light-dark(rgba(104, 98, 142, .20), rgba(195, 197, 207, .16));
-  --paper-mid: light-dark(#fdfbf7, #373534);
+  --paper-mid: light-dark(#fdfbf7, #2f2d2c);
   --glow: light-dark(rgba(219, 224, 224, .47), rgba(193, 172, 151, .10));
-  --surface: light-dark(#ffffff, #474442);
-  --figure-mat: light-dark(#f7f4ef, #514d49);
+  --surface: light-dark(#ffffff, #403d3b);
+  --figure-mat: light-dark(#f7f4ef, #4a4642);
   --contact: light-dark(rgba(255, 255, 255, .7), #4c4845);
   --primary-label: light-dark(#ffffff, #f0e6fa);
   --primary-fill: light-dark(#383847, #514a59);
